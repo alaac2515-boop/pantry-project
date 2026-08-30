@@ -46,4 +46,4 @@ pantry_project/
 4. Check clean_data.csv for results
 
 ## Author
-Alaa - DEPI Data Engineering
+Alaa - DEPI Data scince
